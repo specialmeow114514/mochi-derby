@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>🍡 赛麻薯</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  html,body{margin:0;height:100%;background:#0b0914;color:#e9e4ff;font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif}
+  body{display:flex;flex-direction:column;overflow:hidden}
+  #stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+  #cv{width:100%;height:100%;object-fit:contain;background:#000}
+  #bar{flex:none;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:6px 10px;background:#17122e;border-top:1px solid #3a2f6b;font-size:13px}
+  #bar button{background:#2c2357;color:#fff;border:1px solid #54449a;border-radius:7px;padding:5px 10px;font-size:13px;cursor:pointer}
+  #bar button:hover:not(:disabled){background:#3d3180}
+  #bar button:disabled{opacity:.4;cursor:default}
+  #bar button.on{background:#ff8fc0;color:#2a1038;border-color:#ff8fc0}
+  #bar input[type=text]{background:#0f0b22;color:#fff;border:1px solid #54449a;border-radius:6px;padding:4px 6px;font-size:13px}
+  #bar label{display:flex;align-items:center;gap:4px;color:#c9bff0}
+  #bar .grp{display:flex;gap:3px}
+  #status{color:#ffd34d;min-width:90px}
+  #bar .keys{color:#7f77a8;font-size:12px;margin-left:auto}
+  body.hide #bar{display:none}
+  body.hide{cursor:none}
+  #modal{position:fixed;inset:0;background:rgba(5,3,15,.78);display:flex;align-items:center;justify-content:center;z-index:9}
+  #modal[hidden]{display:none}
+  #mBox{width:min(900px,92vw);background:#1b1536;border:2px solid #ff8fc0;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+  #mTitle{font-size:18px;font-weight:700;color:#ffe27a}
+  #mText{height:min(60vh,520px);background:#0f0b22;color:#e9e4ff;border:1px solid #54449a;border-radius:8px;padding:10px;font:13px/1.6 Consolas,"Microsoft YaHei UI",monospace;resize:vertical}
+  #mBox .row{display:flex;gap:8px;justify-content:flex-end}
+  #mBox button{background:#2c2357;color:#fff;border:1px solid #54449a;border-radius:7px;padding:6px 14px;font-size:14px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="cv" width="1920" height="1080"></canvas></div>
+<div id="bar">
+  <button id="bStart" disabled>▶ 开始</button>
+  <button id="bSkip">⏭ 跳过</button>
+  <button id="bNew">🎲 新一场</button>
+  <label>种子 <input id="iSeed" type="text" size="10"></label>
+  <button id="bSeed">用此种子重跑</button>
+  <label>场次 <input id="iNo" type="text" size="3" value="01"></label>
+  <button id="bReplay" disabled>🔁 重播</button>
+  <span class="grp"><button id="bSp05">0.5×</button><button id="bSp1" class="on">1×</button><button id="bSp2">2×</button></span>
+  <button id="bPlayer" disabled>📋 选手版</button>
+  <button id="bBack" disabled>🔒 后台版</button>
+  <button id="bAfter" disabled>🏁 赛后导出</button>
+  <label><input type="checkbox" id="chOdds" checked> 入场后显示赔率板</label>
+  <label>模拟 <input id="iN" type="text" size="6" value="10000"> 场</label><button id="bSim">🧮 胜率表</button>
+  <button id="bHide">🙈 隐藏按钮</button>
+  <span id="status"></span>
+  <span class="keys">空格 开始/暂停　S 跳过　N 新一场　R 重播　1/2/3 速度　H 隐藏按钮　M 静音</span>
+</div>
+<div id="modal" hidden>
+  <div id="mBox">
+    <div id="mTitle"></div>
+    <textarea id="mText" readonly></textarea>
+    <div class="row"><button id="mCopy">📋 复制</button><button id="mSave">💾 另存为 .md</button><button id="mClose">关闭</button></div>
+  </div>
+</div>
+<script>
+/*__ENGINE__*/
+</script>
+<script>
+/*__ASSETS__*/
+</script>
+<script>
+(function () {
+'use strict';
+/*__APP__*/
+})();
+</script>
+</body>
+</html>

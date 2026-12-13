@@ -1,0 +1,35 @@
+
+body{background:#080b1a;color:#fff9ed}
+#stage,#cv{background:#080b1a}
+#bar{gap:7px 9px;background:#14172b;border-top:1px solid #343a57;padding:9px 15px;justify-content:center}
+#bar button,#mBox button{font:600 13px "Microsoft YaHei UI",sans-serif;border-radius:5px;background:#252a46;border:1px solid #41486b;padding:6px 11px}
+#bar button.on,#bar #bStart{color:#12152d;background:#ffda51;border-color:#ffda51;font-weight:900}
+#bar button:hover:not(:disabled),#bar #bStart:hover:not(:disabled),#mBox button:hover{background:#6ff4dc;color:#101532;border-color:#6ff4dc}
+#bar input[type=text]{border-color:#414867;background:#0b1024;color:white;font-family:Consolas,monospace}
+#bar label{color:#d0d4e6}#bar input[type=checkbox]{accent-color:#ffda51}
+#bar .keys{color:#a9afc8;font-size:12px;margin-left:0}
+#bar #bBack{color:#ffbbb1}#bar #bBack:hover{color:#12152d}
+#status{color:#80edd5}#mBox{background:#191e35;border:1px solid #505775;border-top:4px solid #ffda51}
+#mText{background:#101327;border-color:#464e70}
+@media(max-width:1100px){#bar{gap:4px 6px;padding:5px}#bar button{padding:4px 7px}#bar .keys{display:none}}
+
+#going{display:flex;gap:0;align-items:center;white-space:nowrap}
+#going span{color:#d0d4e6;margin-right:5px}
+#bar #going button{padding:5px 11px;border-radius:0;background:#141831;color:#d3d7e7}
+#bar #going #bDirt{border-radius:5px 0 0 5px}
+#bar #going #bTurf{border-radius:0 5px 5px 0;margin-left:-1px}
+#bar #going button:hover{color:white;border-color:#d0d4e6;z-index:1}
+#bar #going #bDirt[aria-pressed=true]{color:#29172a;background:#ffbb83;border-color:#ffbb83}
+#bar #going #bTurf[aria-pressed=true]{color:#0c2a27;background:#73e8b9;border-color:#73e8b9}
+
+#audio5{display:inline-flex;align-items:center;gap:6px}
+#bar #audio5 button{padding:5px 9px;color:#afb6d1;background:#13172e}
+#bar #audio5 button[aria-pressed=true]{color:#a8f7de;border-color:#387967;background:#163736}
+#bar #audio5 button:hover{border-color:#a8f7de}
+#musicVolume{width:72px;margin:0;accent-color:#73e8b9;cursor:pointer}
+@media(min-width:1280px){#bar{gap:6px 7px}#bar button{padding:6px 9px}}
+
+#bar #bCaption{white-space:nowrap;padding:5px 8px;color:#b9c2d8;background:#13172e}
+#bar #bCaption[aria-pressed=true]{color:#a8f7de;border-color:#387967;background:#163736}
+#bar #bCaption:hover{border-color:#a8f7de}
+@media(min-width:1800px){#bar{column-gap:6px}#bar button{padding-inline:8px}}
